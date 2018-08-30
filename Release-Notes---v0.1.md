@@ -46,6 +46,6 @@ This release can be installed by checking out the `v0.1` tag from the [Combine-P
     * lineage between Jobs and Records is fairly well established already in Combine
     * would require capturing and saving more of the parameters for running a Job, such that it could be re-run without user intervention
     * would indirectly support and require ability to re-run Jobs and chain Jobs together (use one as input for another, *before* running)
-  * aggressive testing and feedback to improve UI
+  * revisit mostly abandoned unit testing
 
   
