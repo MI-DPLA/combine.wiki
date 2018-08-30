@@ -10,6 +10,8 @@ This release can be installed by checking out the `v0.1` tag from the [Combine-P
 
 ### Release notes:
 
+  * baseline original proposed functionality
+    * harvesting, transforming, merging, and analyzing metadata records
   * embraced and implemented [MongoDB](https://www.mongodb.com/) where DB storage required high churn CRUD, as was experiencing significant performance problems at scale with relatively untuned MySQL
     * determined that gauranteed persistence and ACID compliance is not as important in a "pipeline" setting like Combine, where iteration of Jobs and Records is encouraged
   * settled on [XML2kvp, "XML to Key/Value Pairs"](https://combine.readthedocs.io/en/master/configuration.html#field-mapper-configurations) for mapping XML records to support indexing and cross-document analysis
