@@ -2,7 +2,7 @@
 
 This first release of 🚜 Combine -- whoohoo! -- is an arguably full function, but still rough around the edges version.  
 
-Though a few individuals have generously given their time for testing and feedback, it's been a *small* group of generous people, and Combine would undoubtedly benefit from more eyes, testing, and perspectives.  
+Big thanks to a few individuals who have very generously given their time for testing and feedback, but it's been a *small* group of generous people, and Combine would undoubtedly benefit from more eyes, testing, and perspectives.  
 
 But, this version represents a version supporting some actual metadata aggregation work in production, and is a good line in the sand for future testing and development.
 
