@@ -1,5 +1,7 @@
 ## Release Notes - v0.1
 
+See release: https://github.com/WSULib/combine/releases/tag/v0.1
+
 This first release of 🚜 Combine -- whoohoo! -- is an arguably full function, but still rough around the edges version.  
 
 Big thanks to a few individuals who have very generously given their time for testing and feedback, but it's been a *small* group of generous people, and Combine would undoubtedly benefit from more eyes, testing, and perspectives.  
