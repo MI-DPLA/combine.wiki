@@ -1,8 +1,9 @@
 ## v0.3
   * automatically handle Livy sessions
   * re-introduce global search
+  * update quickstart, bootstrap demo data
 
-## v0.2
+## [v0.2 (released)](https://github.com/WSULib/combine/releases/tag/v0.2)
   * re-run Job(s), supporting pipelines
     * editable job parameters for re-runs
   * static harvests accept .zip files
