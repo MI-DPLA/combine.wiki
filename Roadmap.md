@@ -1,8 +1,12 @@
-## v0.3
-  * automatically handle Livy sessions
+## Docket
   * re-introduce global search
+  * most/all Record tables powered by ElasticSearch, not Mongo
   * update quickstart, bootstrap demo data
   * XML Schema (XSD) validation
+  
+## v0.3
+  * automatically handle Livy sessions 
+  * some Livy / Spark tuning via Combine settings
 
 ## [v0.2 (released)](https://github.com/WSULib/combine/releases/tag/v0.2)
   * re-run Job(s), supporting pipelines
