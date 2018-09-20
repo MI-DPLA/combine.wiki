@@ -2,7 +2,8 @@
   * re-introduce global search
   * most/all Record tables powered by ElasticSearch, not Mongo
   * update quickstart, bootstrap demo data
-  * XML Schema (XSD) validation
+  * XML Schema (XSD) validation, [#289](https://github.com/WSULib/combine/issues/289)
+  * filter each input job separately, [#294](https://github.com/WSULib/combine/issues/294)
   
 ## v0.3
   * automatically handle Livy sessions 
