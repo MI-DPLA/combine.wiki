@@ -1,4 +1,4 @@
-## Method for Releases
+## Release Conventions
 
 ### Creating tagged release
 
