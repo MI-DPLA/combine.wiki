@@ -3,8 +3,9 @@
 ### Creating tagged release
 
 1. Work in `dev`, merge to `master`
-2. Create tag with version number, e.g. `git tag -a v0.1 -m "v0.1"`
-3. Navigate to [Releases](https://github.com/WSULib/combine/releases) and "Draft a new release" from this newly created tag
+2. Create tag with version number, e.g. `git tag -a v#.# -m "v#.#"`
+3. Push tag to GitHub, `git push v#.#`
+4. Navigate to [Releases](https://github.com/WSULib/combine/releases) and "Draft a new release" from this newly created tag
 
 Encouraged to include notes to explain the version, and how it differentiates from previous versions, or if includes breaking changes.
 
