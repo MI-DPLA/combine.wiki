@@ -8,6 +8,8 @@
   * automatically handle Livy sessions 
   * some Livy / Spark tuning via Combine settings
   * XML Schema (XSD) validation, [#289](https://github.com/WSULib/combine/issues/289)
+  * **Upgrading to v0.3**
+    * addition of icons, will need to update static files by running `./manage.py collectstatic` from `/opt/combine`
 
 ## [v0.2 (released)](https://github.com/WSULib/combine/releases/tag/v0.2)
   * re-run Job(s), supporting pipelines
