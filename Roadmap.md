@@ -1,13 +1,13 @@
 ## Docket
   * re-introduce global search
   * most/all Record tables powered by ElasticSearch, not Mongo
-  * update quickstart, bootstrap demo data
-  * XML Schema (XSD) validation, [#289](https://github.com/WSULib/combine/issues/289)
+  * update quickstart, bootstrap demo data  
   * filter each input job separately, [#294](https://github.com/WSULib/combine/issues/294)
   
 ## v0.3
   * automatically handle Livy sessions 
   * some Livy / Spark tuning via Combine settings
+  * XML Schema (XSD) validation, [#289](https://github.com/WSULib/combine/issues/289)
 
 ## [v0.2 (released)](https://github.com/WSULib/combine/releases/tag/v0.2)
   * re-run Job(s), supporting pipelines
