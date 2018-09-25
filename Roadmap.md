@@ -4,6 +4,10 @@
   * update quickstart, bootstrap demo data  
   * filter each input job separately, [#294](https://github.com/WSULib/combine/issues/294)
   
+## v0.4
+  * scripted harvesting
+  * spreadsheet / tabular harvesting
+
 ## v0.3
   * automatically handle Livy sessions 
   * some Livy / Spark tuning via Combine settings
