@@ -2,7 +2,6 @@
   * re-introduce global search
   * most/all Record tables powered by ElasticSearch, not Mongo
   * update quickstart, bootstrap demo data  
-  * filter each input job separately, [#294](https://github.com/WSULib/combine/issues/294)
   
 ## v0.4
   * scripted harvesting
@@ -12,6 +11,7 @@
   * automatically handle Livy sessions 
   * some Livy / Spark tuning via Combine settings
   * XML Schema (XSD) validation, [#289](https://github.com/WSULib/combine/issues/289)
+  * filter each input job separately, [#294](https://github.com/WSULib/combine/issues/294)
   * **Upgrading to v0.3**
     * addition of icons, will need to update static files by running `./manage.py collectstatic` from `/opt/combine`
 
