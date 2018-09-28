@@ -4,10 +4,10 @@
   * update quickstart, bootstrap demo data  
   * publish routes limited by Organization [#249](https://github.com/WSULib/combine/issues/249)
   * more robust background tasks, e.g. Celery [#184](https://github.com/WSULib/combine/issues/184)
-  
-## v0.4
   * scripted harvesting
   * spreadsheet / tabular harvesting
+  
+## v0.4
 
 ## v0.3
   * automatically handle Livy sessions 
