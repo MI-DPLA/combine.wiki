@@ -9,7 +9,7 @@
   
 ## v0.4
 
-## v0.3
+## [v0.3](https://github.com/WSULib/combine/milestone/1)
   * automatically handle Livy sessions 
   * some Livy / Spark tuning via Combine settings
   * XML Schema (XSD) validation, [#289](https://github.com/WSULib/combine/issues/289)
