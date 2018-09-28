@@ -17,10 +17,10 @@
   * **Upgrading to v0.3**
     * addition of icons, will need to update static files by running `./manage.py collectstatic` from `/opt/combine`
 
-## [v0.2 (released)](https://github.com/WSULib/combine/releases/tag/v0.2)
+## v0.2 [(released)](https://github.com/WSULib/combine/releases/tag/v0.2)
   * re-run Job(s), supporting pipelines
     * editable job parameters for re-runs
   * static harvests accept .zip files
 
-## [v0.1 (released)](https://github.com/WSULib/combine/releases/tag/v0.1)
+## v0.1 [(released)](https://github.com/WSULib/combine/releases/tag/v0.1)
   * first release
