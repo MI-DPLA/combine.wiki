@@ -17,6 +17,7 @@
   * filter each input job separately, [#294](https://github.com/WSULib/combine/issues/294)
   * **Upgrading to v0.3**
     * addition of icons, will need to update static files by running `./manage.py collectstatic` from `/opt/combine`
+    * bump `wait_timeout` and `interactive_timeout` in `/etc/mysql/my.cnf` to max value of `31536000`
 
 ## v0.2 [(released)](https://github.com/WSULib/combine/releases/tag/v0.2)
   * re-run Job(s), supporting pipelines
