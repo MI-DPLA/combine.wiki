@@ -10,9 +10,7 @@
 ## [v0.4](https://github.com/WSULib/combine/milestone/2)
 
 ## [v0.3](https://github.com/WSULib/combine/milestone/1)
-  * automatically handle Livy sessions
-    * restarting if lost
-    * stale connections to database(s) 
+  * automatically handle Livy sessions [#296](https://github.com/WSULib/combine/issues/296), [#304](https://github.com/WSULib/combine/issues/304), [#305](https://github.com/WSULib/combine/issues/305) 
   * some Livy / Spark tuning via Combine settings
   * XML Schema (XSD) validation, [#289](https://github.com/WSULib/combine/issues/289)
   * filter each input job separately, [#294](https://github.com/WSULib/combine/issues/294)
