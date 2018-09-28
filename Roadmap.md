@@ -6,7 +6,7 @@
   * more robust background tasks, e.g. Celery [#184](https://github.com/WSULib/combine/issues/184)
   * scripted harvesting
   * spreadsheet / tabular harvesting
-  * unit testing
+  * unit testing [#306](https://github.com/WSULib/combine/issues/306)
   
 ## [v0.4](https://github.com/WSULib/combine/milestone/2)
 
