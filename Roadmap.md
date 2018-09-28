@@ -12,6 +12,7 @@
   * some Livy / Spark tuning via Combine settings
   * XML Schema (XSD) validation, [#289](https://github.com/WSULib/combine/issues/289)
   * filter each input job separately, [#294](https://github.com/WSULib/combine/issues/294)
+  * publish routes limited by Organization [#249](https://github.com/WSULib/combine/issues/249)
   * **Upgrading to v0.3**
     * addition of icons, will need to update static files by running `./manage.py collectstatic` from `/opt/combine`
 
