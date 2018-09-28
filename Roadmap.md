@@ -7,7 +7,7 @@
   * scripted harvesting
   * spreadsheet / tabular harvesting
   
-## v0.4
+## [v0.4](https://github.com/WSULib/combine/milestone/2)
 
 ## [v0.3](https://github.com/WSULib/combine/milestone/1)
   * automatically handle Livy sessions 
