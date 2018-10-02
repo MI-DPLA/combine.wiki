@@ -15,6 +15,8 @@
   * some Livy / Spark tuning via Combine settings
   * XML Schema (XSD) validation, [#289](https://github.com/WSULib/combine/issues/289)
   * filter each input job separately, [#294](https://github.com/WSULib/combine/issues/294)
+  * ability to clone Jobs [#307](https://github.com/WSULib/combine/issues/307)
+  * include downstream Jobs during move, delete, rerun, and clone Jobs
   * **Upgrading to v0.3**
     * addition of icons, will need to update static files by running `./manage.py collectstatic` from `/opt/combine`
     * bump `wait_timeout` and `interactive_timeout` in `/etc/mysql/my.cnf` to max value of `31536000`
