@@ -13,6 +13,7 @@
 
 ## [v0.3](https://github.com/WSULib/combine/milestone/1)
   * automatically handle Livy sessions [#243](https://github.com/WSULib/combine/issues/243), [#296](https://github.com/WSULib/combine/issues/296), [#304](https://github.com/WSULib/combine/issues/304), [#305](https://github.com/WSULib/combine/issues/305) 
+  * improved Livy Job stopping/deleting [#248](https://github.com/WSULib/combine/issues/248)
   * some Livy / Spark tuning via Combine settings
   * XML Schema (XSD) validation, [#289](https://github.com/WSULib/combine/issues/289)
   * filter each input job separately, [#294](https://github.com/WSULib/combine/issues/294)
