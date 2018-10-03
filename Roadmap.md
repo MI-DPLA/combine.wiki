@@ -7,6 +7,7 @@
   * scripted harvesting
   * spreadsheet / tabular harvesting
   * unit testing [#306](https://github.com/WSULib/combine/issues/306)
+  * better progress reporting for Jobs in GUI
   
 ## [v0.4](https://github.com/WSULib/combine/milestone/2)
 
