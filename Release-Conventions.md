@@ -4,7 +4,7 @@
 
 1. Work in `dev`, merge to `master`
 2. Create tag with version number, e.g. `git tag -a v#.# -m "v#.#"`
-3. Push tag to GitHub, `git push v#.#`
+3. Push tag to GitHub, `git push origin v#.#`
 4. Navigate to [Releases](https://github.com/WSULib/combine/releases) and "Draft a new release" from this newly created tag
 5. Include release as build for [Read the Docs documentation](https://readthedocs.org/dashboard/combine/versions/)
 
