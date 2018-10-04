@@ -19,9 +19,11 @@
   * filter each input job separately, [#294](https://github.com/WSULib/combine/issues/294)
   * ability to clone Jobs [#307](https://github.com/WSULib/combine/issues/307)
   * include downstream Jobs during move, delete, rerun, and clone Jobs
+  * improve responsiveness of validation and record counts [#308](https://github.com/WSULib/combine/issues/308)
   * **Upgrading to v0.3**
-    * addition of icons, will need to update static files by running `./manage.py collectstatic` from `/opt/combine`
+    * update all static files by running `./manage.py collectstatic` from `/opt/combine`
     * bump `wait_timeout` and `interactive_timeout` in `/etc/mysql/my.cnf` to max value of `31536000`
+    * add redirect to nginx configuration, `rewrite ^/$ /combine redirect;` to file `/etc/nginx/sites-available/combine`
 
 ## v0.2 [(released)](https://github.com/WSULib/combine/releases/tag/v0.2)
   * re-run Job(s), supporting pipelines
