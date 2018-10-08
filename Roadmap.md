@@ -9,6 +9,7 @@
   * better progress reporting for Jobs in GUI
   
 ## [v0.4](https://github.com/WSULib/combine/milestone/2)
+  * improved OAI Harvest interface
 
 ## [v0.3](https://github.com/WSULib/combine/milestone/1)
   * more robust background tasks, e.g. Celery [#184](https://github.com/WSULib/combine/issues/184)
