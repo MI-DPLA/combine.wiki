@@ -1,15 +1,15 @@
 ## Docket
   * re-introduce global search
-  * most/all Record tables powered by ElasticSearch, not Mongo
-  * update quickstart, bootstrap demo data  
+  * most/all Record tables powered by ElasticSearch, not Mongo  
   * publish routes limited by Organization [#249](https://github.com/WSULib/combine/issues/249)
   * scripted harvesting
-  * spreadsheet / tabular harvesting
-  * unit testing [#306](https://github.com/WSULib/combine/issues/306)
+  * spreadsheet / tabular harvesting  
   * better progress reporting for Jobs in GUI
   
 ## [v0.4](https://github.com/WSULib/combine/milestone/2)
   * improved OAI Harvest interface
+  * update quickstart, bootstrap demo data
+  * unit testing [#306](https://github.com/WSULib/combine/issues/306)
 
 ## [v0.3](https://github.com/WSULib/combine/milestone/1)
   * more robust background tasks, e.g. Celery [#184](https://github.com/WSULib/combine/issues/184)
