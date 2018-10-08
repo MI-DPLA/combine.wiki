@@ -11,7 +11,7 @@
   * update quickstart, bootstrap demo data
   * unit testing [#306](https://github.com/WSULib/combine/issues/306)
 
-## [v0.3 (released)](https://github.com/WSULib/combine/releases/tag/v0.3)
+## [v0.3](https://github.com/WSULib/combine/milestone/1) [(released)](https://github.com/WSULib/combine/releases/tag/v0.3)
   * more robust background tasks, e.g. Celery [#184](https://github.com/WSULib/combine/issues/184)
   * automatically handle Livy sessions [#243](https://github.com/WSULib/combine/issues/243), [#296](https://github.com/WSULib/combine/issues/296), [#304](https://github.com/WSULib/combine/issues/304), [#305](https://github.com/WSULib/combine/issues/305) 
   * improved Livy Job stopping/deleting [#248](https://github.com/WSULib/combine/issues/248)
