@@ -17,6 +17,8 @@
   * fix for new validations run, removing all others
   * improve combine git branch/tag for GUI
   * adding generic metadataPrefix to OAI-PMH compliance
+  * ability to add/remove input Jobs [#325](https://github.com/WSULib/combine/issues/325)
+  * handle more static upload types [#324](https://github.com/WSULib/combine/issues/324)
 
 ## [v0.3](https://github.com/WSULib/combine/milestone/1) [(released)](https://github.com/WSULib/combine/releases/tag/v0.3)
   * more robust background tasks, e.g. Celery [#184](https://github.com/WSULib/combine/issues/184)
