@@ -10,6 +10,7 @@
   * improved OAI Harvest interface
   * update quickstart, bootstrap demo data
   * unit testing [#306](https://github.com/WSULib/combine/issues/306)
+  * export/import state [#132](https://github.com/WSULib/combine/issues/132)
 
 ## v0.3.1
   * bug fixes from django-background-tasks to celery transition
