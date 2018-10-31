@@ -5,11 +5,11 @@
   * scripted harvesting
   * spreadsheet / tabular harvesting  
   * better progress reporting for Jobs in GUI
+  * unit testing [#306](https://github.com/WSULib/combine/issues/306)
   
 ## [v0.4](https://github.com/WSULib/combine/milestone/2)
   * improved OAI Harvest interface
   * update quickstart, bootstrap demo data
-  * unit testing [#306](https://github.com/WSULib/combine/issues/306)
   * export/import state [#132](https://github.com/WSULib/combine/issues/132)
   * optionally keep `<header>` for OAI harvested records [#328](https://github.com/WSULib/combine/issues/328)
   * methods for adding/removing input Jobs [#325](https://github.com/WSULib/combine/issues/325)
