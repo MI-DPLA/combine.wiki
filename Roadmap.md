@@ -6,6 +6,7 @@
   * spreadsheet / tabular harvesting  
   * better progress reporting for Jobs in GUI
   * unit testing [#306](https://github.com/WSULib/combine/issues/306)
+  * multiple, ordered transformations for Transform job [#348](https://github.com/WSULib/combine/issues/348)
   
 ## [v0.4](https://github.com/WSULib/combine/milestone/2)
   * improved OAI Harvest interface
