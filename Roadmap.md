@@ -15,6 +15,9 @@
   * optionally keep `<header>` for OAI harvested records [#328](https://github.com/WSULib/combine/issues/328)
   * methods for adding/removing input Jobs [#325](https://github.com/WSULib/combine/issues/325)
 
+## v0.3.2
+  * ability to export/import state [#132](https://github.com/WSULib/combine/issues/132)
+
 ## v0.3.1
   * bug fixes from django-background-tasks to celery transition
   * fix for new jobs with validations run not showing validation results
