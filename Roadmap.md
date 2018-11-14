@@ -6,14 +6,18 @@
   * spreadsheet / tabular harvesting  
   * better progress reporting for Jobs in GUI
   * unit testing [#306](https://github.com/WSULib/combine/issues/306)
-  * multiple, ordered transformations for Transform job [#348](https://github.com/WSULib/combine/issues/348)
-  
-## [v0.4](https://github.com/WSULib/combine/milestone/2)
+  * multiple, ordered transformations for Transform job [#348](https://github.com/WSULib/combine/issues/348)  
   * improved OAI Harvest interface
   * update quickstart, bootstrap demo data
-  * export/import state [#132](https://github.com/WSULib/combine/issues/132)
-  * optionally keep `<header>` for OAI harvested records [#328](https://github.com/WSULib/combine/issues/328)
-  * methods for adding/removing input Jobs [#325](https://github.com/WSULib/combine/issues/325)
+
+## [v0.4](https://github.com/WSULib/combine/milestone/2)
+  * introduce `COMBINE_VERSION` to Jobs, exports, and Django app
+    * management `update` command with version specific update code snippets
+  * [support multiple, chained, ordered Transformations](https://github.com/WSULib/combine/issues/348)
+
+## v0.3.3
+  * bug fixes for State Export/Import
+  * management Combine `update` command 
 
 ## v0.3.2
   * ability to export/import state [#132](https://github.com/WSULib/combine/issues/132)
