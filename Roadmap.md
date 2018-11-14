@@ -8,12 +8,12 @@
   * unit testing [#306](https://github.com/WSULib/combine/issues/306)
   * multiple, ordered transformations for Transform job [#348](https://github.com/WSULib/combine/issues/348)  
   * improved OAI Harvest interface
-  * update quickstart, bootstrap demo data
 
 ## [v0.4](https://github.com/WSULib/combine/milestone/2)
   * introduce `COMBINE_VERSION` to Jobs, exports, and Django app
     * management `update` command with version specific update code snippets
   * [support multiple, chained, ordered Transformations](https://github.com/WSULib/combine/issues/348)
+  * update quickstart, bootstrap demo data
 
 ## v0.3.3
   * bug fixes for State Export/Import
