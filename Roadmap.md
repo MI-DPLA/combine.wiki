@@ -11,6 +11,14 @@
 ## v0.5
   * update quickstart, bootstrap demo data
 
+### v0.5 - upgrade notes
+
+  * reinstall es2csv:
+```
+# "sudo" is important here, as this installs to base OS python instance (2.7.x)
+sudo pip install --upgrade git+https://github.com/WSULib/es2csv.git
+```
+
 ## [v0.4](https://github.com/WSULib/combine/milestone/2)
   * introduce `COMBINE_VERSION` to Jobs, exports, and Django app
     * management `update` command with version specific update code snippets
