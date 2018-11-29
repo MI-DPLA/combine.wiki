@@ -2,17 +2,16 @@
   * re-introduce global search
   * most/all Record tables powered by ElasticSearch, not Mongo  
   * publish routes limited by Organization [#249](https://github.com/WSULib/combine/issues/249)
-  * scripted harvesting
-  * spreadsheet / tabular harvesting
+  * scripted harvesting  
   * better progress reporting for Jobs in GUI
   * unit testing [#306](https://github.com/WSULib/combine/issues/306)
   * improved OAI Harvest interface
-
-## v0.5
   * update quickstart, bootstrap demo data
 
-### v0.5 - upgrade notes
+## v0.5
+  * spreadsheet / tabular harvesting
 
+### v0.5 - upgrade notes
   * reinstall es2csv:
 ```
 # "sudo" is important here, as this installs to base OS python instance (2.7.x)
