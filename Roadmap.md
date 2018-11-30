@@ -13,7 +13,7 @@
 
 ### v0.5 - upgrade notes
 
-To support some of the conversion work between XML, CSV, and JSON that is required for spreadsheet/tabular exporting and harvesting that is found in `v0.5`, upgrading Spark from `2.1.0` to `2.3.2` is required, and the associated related updates.
+To support some of the conversion work between XML, CSV, and JSON required for spreadsheet/tabular exporting and harvesting in `v0.5`, upgrading Spark from `2.1.0` to `2.3.2` is required, and the associated related updates.  
 
 Required changes for Spark upgrade include:
   * updating Spark installation at `/opt/spark` to version `2.3.2`
