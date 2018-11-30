@@ -14,6 +14,7 @@
 ### v0.5 - upgrade notes
   * reinstall es2csv:
 ```
+# update es2csv installation
 # "sudo" is important here, as this installs to base OS python instance (2.7.x)
 sudo pip install --upgrade git+https://github.com/WSULib/es2csv.git
 ```
