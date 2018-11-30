@@ -12,9 +12,16 @@
   * spreadsheet / tabular harvesting
 
 ### v0.5 - upgrade notes
-  * reinstall es2csv:
+
+To support some of the conversion work between XML, CSV, and JSON that is required for spreadsheet/tabular exporting and harvesting that is found in `v0.5`, upgrading Spark from `2.1.0` to `2.3.2` is required, and the associated related updates.
+
+Required changes for Spark upgrade include:
+  * updating Spark installation at `/opt/spark` to version `2.3.2`
+  * updating `/opt/spark/conf/spark-defaults.conf` to bump MongoConnector to `org.mongodb.spark:mongo-spark-connector_2.11:2.3.1`
+
+Updated es2csv to [WSUlib fork](https://github.com/WSULib/es2csv) that introduces optional "kibana style" delimiter:
 ```
-# update es2csv installation
+# issued from anywhere
 # "sudo" is important here, as this installs to base OS python instance (2.7.x)
 sudo pip install --upgrade git+https://github.com/WSULib/es2csv.git
 ```
