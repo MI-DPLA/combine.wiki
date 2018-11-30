@@ -19,7 +19,7 @@ Required changes for Spark upgrade include:
   * updating Spark installation at `/opt/spark` to version `2.3.2`
   * updating `/opt/spark/conf/spark-defaults.conf` to bump MongoConnector to `org.mongodb.spark:mongo-spark-connector_2.11:2.3.1`
 
-Updated es2csv to [WSUlib fork](https://github.com/WSULib/es2csv) that introduces optional "kibana style" delimiter (not required, but encouraged):
+Updated es2csv to [WSUlib fork](https://github.com/WSULib/es2csv) that introduces optional "kibana style" delimiter:
 ```
 # issued from anywhere
 # "sudo" is important here, as this installs to base OS python instance (2.7.x)
