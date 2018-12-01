@@ -26,6 +26,16 @@ Updated es2csv to [WSUlib fork](https://github.com/WSULib/es2csv) that introduce
 sudo pip install --upgrade git+https://github.com/WSULib/es2csv.git
 ```
 
+Upload XML2kvp to Spark context:
+  * Update Livy conf to include `/opt/combine/spark` as allowed upload directory, read as such:
+```
+livy.file.local-dir-whitelist = /opt/ingestion3/target/scala-2.11/,/opt/combine/core/spark/,/opt/combine/core/,/usr/share/java/
+```
+  * include `xml2kvp.py` in uploaded files by updating `localsettings.py`:
+```
+'file://%s/core/spark/console.py' % COMBINE_INSTALL_PATH.rstrip('/'),
+```
+
 ## [v0.4](https://github.com/WSULib/combine/milestone/2)
   * introduce `COMBINE_VERSION` to Jobs, exports, and Django app
     * management `update` command with version specific update code snippets
