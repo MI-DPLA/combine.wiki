@@ -36,6 +36,11 @@ livy.file.local-dir-whitelist = /opt/ingestion3/target/scala-2.11/,/opt/combine/
 'file://%s/core/spark/console.py' % COMBINE_INSTALL_PATH.rstrip('/'),
 ```
 
+Might need some example/demo XML2kvp config JSON:
+```
+{"include_all_attributes":true,"include_sibling_id":true,"include_xml_prop":true,"multivalue_delim":"|","node_delim":"___","ns_prefix_delim":"|","remove_ns_prefix":false,"skip_attribute_ns_declarations":true,"skip_repeating_values":false,"skip_root":false,"nsmap":{"oai_dc":"http://www.openarchives.org/OAI/2.0/oai_dc/","xsi":"http://www.w3.org/2001/XMLSchema-instance","dc":"http://purl.org/dc/elements/1.1/","mods":"http://www.loc.gov/mods/v3"}}
+```
+
 ## [v0.4](https://github.com/WSULib/combine/milestone/2)
   * introduce `COMBINE_VERSION` to Jobs, exports, and Django app
     * management `update` command with version specific update code snippets
