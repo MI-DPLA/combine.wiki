@@ -10,6 +10,7 @@
 
 ## v0.5
   * spreadsheet / tabular harvesting
+    * requires upgrading Spark version from `2.1.0` to `2.3.2`
 
 ## [v0.4](https://github.com/WSULib/combine/milestone/2)
   * introduce `COMBINE_VERSION` to Jobs, exports, and Django app
