@@ -11,36 +11,6 @@
 ## v0.5
   * spreadsheet / tabular harvesting
 
-### v0.5 - upgrade notes
-
-To support some of the conversion work between XML, CSV, and JSON required for spreadsheet/tabular exporting and harvesting in `v0.5`, upgrading Spark from `2.1.0` to `2.3.2` is required, and the associated related updates.  
-
-Required changes for Spark upgrade include:
-  * updating Spark installation at `/opt/spark` to version `2.3.2`
-  * updating `/opt/spark/conf/spark-defaults.conf` to bump MongoConnector to `org.mongodb.spark:mongo-spark-connector_2.11:2.3.1`
-
-Updated es2csv to [WSUlib fork](https://github.com/WSULib/es2csv) that introduces optional "kibana style" delimiter:
-```
-# issued from anywhere
-# "sudo" is important here, as this installs to base OS python instance (2.7.x)
-sudo pip install --upgrade git+https://github.com/WSULib/es2csv.git
-```
-
-Upload XML2kvp to Spark context:
-  * Update Livy conf to include `/opt/combine/spark` as allowed upload directory, read as such:
-```
-livy.file.local-dir-whitelist = /opt/ingestion3/target/scala-2.11/,/opt/combine/core/spark/,/opt/combine/core/,/usr/share/java/
-```
-  * include `xml2kvp.py` in uploaded files by updating `localsettings.py`:
-```
-'file://%s/core/spark/console.py' % COMBINE_INSTALL_PATH.rstrip('/'),
-```
-
-Might need some example/demo XML2kvp config JSON:
-```
-{"include_all_attributes":true,"include_sibling_id":true,"include_xml_prop":true,"multivalue_delim":"|","node_delim":"___","ns_prefix_delim":"|","remove_ns_prefix":false,"skip_attribute_ns_declarations":true,"skip_repeating_values":false,"skip_root":false,"nsmap":{"oai_dc":"http://www.openarchives.org/OAI/2.0/oai_dc/","xsi":"http://www.w3.org/2001/XMLSchema-instance","dc":"http://purl.org/dc/elements/1.1/","mods":"http://www.loc.gov/mods/v3"}}
-```
-
 ## [v0.4](https://github.com/WSULib/combine/milestone/2)
   * introduce `COMBINE_VERSION` to Jobs, exports, and Django app
     * management `update` command with version specific update code snippets
