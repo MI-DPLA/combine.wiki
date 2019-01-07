@@ -8,6 +8,9 @@
   * improved OAI Harvest interface
   * update quickstart, bootstrap demo data
 
+## v0.6
+  * [exporting/publishing records to S3](https://github.com/WSULib/combine/issues/371)
+
 ## v0.5
   * spreadsheet / tabular harvesting
     * requires upgrading Spark version from `2.1.0` to `2.3.2`
