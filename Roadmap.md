@@ -15,7 +15,7 @@
   * spreadsheet / tabular harvesting
     * requires upgrading Spark version from `2.1.0` to `2.3.2`
 
-## [v0.4](https://github.com/WSULib/combine/milestone/2)
+## v0.4
   * introduce `COMBINE_VERSION` to Jobs, exports, and Django app
     * management `update` command with version specific update code snippets
   * [support multiple, chained, ordered Transformations](https://github.com/WSULib/combine/issues/348)
@@ -37,7 +37,7 @@
   * ability to add/remove input Jobs [#325](https://github.com/WSULib/combine/issues/325)
   * handle more static upload types [#324](https://github.com/WSULib/combine/issues/324)
 
-## [v0.3](https://github.com/WSULib/combine/milestone/1) [(released)](https://github.com/WSULib/combine/releases/tag/v0.3)
+## v0.3
   * more robust background tasks, e.g. Celery [#184](https://github.com/WSULib/combine/issues/184)
   * automatically handle Livy sessions [#243](https://github.com/WSULib/combine/issues/243), [#296](https://github.com/WSULib/combine/issues/296), [#304](https://github.com/WSULib/combine/issues/304), [#305](https://github.com/WSULib/combine/issues/305) 
   * improved Livy Job stopping/deleting [#248](https://github.com/WSULib/combine/issues/248)
@@ -48,10 +48,10 @@
   * include downstream Jobs during move, delete, rerun, and clone Jobs
   * improve responsiveness of validation and record counts [#308](https://github.com/WSULib/combine/issues/308)
 
-## v0.2 [(released)](https://github.com/WSULib/combine/releases/tag/v0.2)
+## v0.2 
   * re-run Job(s), supporting pipelines
     * editable job parameters for re-runs
   * static harvests accept .zip files
 
-## v0.1 [(released)](https://github.com/WSULib/combine/releases/tag/v0.1)
+## v0.1
   * first release
