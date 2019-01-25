@@ -12,6 +12,7 @@
   * [exporting/publishing records to S3](https://github.com/WSULib/combine/issues/371)
   * update notes
     * need to add `org.apache.hadoop:hadoop-aws:2.7.3` to `spark-defaults.conf`
+    * need to add `TARGET_RECORDS_PER_PARTITION` to `localsettings.py`
 
 ## v0.5
   * spreadsheet / tabular harvesting
