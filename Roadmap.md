@@ -10,6 +10,8 @@
 
 ## v0.6
   * [exporting/publishing records to S3](https://github.com/WSULib/combine/issues/371)
+  * update notes
+    * need to add `org.apache.hadoop:hadoop-aws:2.7.3` to `spark-defaults.conf`
 
 ## v0.5
   * spreadsheet / tabular harvesting
