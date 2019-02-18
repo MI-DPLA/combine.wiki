@@ -10,9 +10,13 @@
 
 ## v0.6
   * [exporting/publishing records to S3](https://github.com/WSULib/combine/issues/371)
+  * support Docker deployment of Combine
   * update notes
     * need to add `org.apache.hadoop:hadoop-aws:2.7.3` to `spark-defaults.conf`
-    * need to add `TARGET_RECORDS_PER_PARTITION` to `localsettings.py`
+    * update `localsettings.py`:
+      * add `TARGET_RECORDS_PER_PARTITION`, default `5000`
+      * add `MONGO_HOST`, default `127.0.0.1`
+      * add `COMBINE_DEPLOYMENT`, default `server`
 
 ## v0.5
   * spreadsheet / tabular harvesting
