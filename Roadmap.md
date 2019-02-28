@@ -10,7 +10,7 @@
 
 ## v0.6
   * [exporting/publishing records to S3](https://github.com/WSULib/combine/issues/371)
-  * support Docker deployment of Combine
+  * support [Docker deployment of Combine](https://github.com/WSULib/combine-docker)
   * update notes
     * need to add `org.apache.hadoop:hadoop-aws:2.7.3` to `spark-defaults.conf`
     * update `localsettings.py`:
