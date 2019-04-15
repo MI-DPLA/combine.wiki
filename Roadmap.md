@@ -1,12 +1,16 @@
 ## Docket
-  * re-introduce global search
   * most/all Record tables powered by ElasticSearch, not Mongo  
-  * publish routes limited by Organization [#249](https://github.com/WSULib/combine/issues/249)
   * scripted harvesting  
   * better progress reporting for Jobs in GUI
   * unit testing [#306](https://github.com/WSULib/combine/issues/306)
   * improved OAI Harvest interface
-  * update quickstart, bootstrap demo data
+
+## v0.8
+  * re-introduce global search
+  * update QuickStart docs, bootstrap with demo data?
+
+## v0.7
+  * introduce Published Subsets
 
 ## v0.6
   * [exporting/publishing records to S3](https://github.com/WSULib/combine/issues/371)
