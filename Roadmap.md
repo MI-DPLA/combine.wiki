@@ -1,3 +1,9 @@
+***
+
+**Note:** This roadmap has been deprecated in favor of a `CHANGELOG.md` file at the repository root.  All future notes will added there, and this kept for what is below.
+
+***
+
 ## Docket
   * most/all Record tables powered by ElasticSearch, not Mongo  
   * scripted harvesting  
