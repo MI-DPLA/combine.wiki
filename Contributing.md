@@ -21,4 +21,5 @@ Currently, the workflow is to:
   * work from task appropriate branches, e.g. `improvemapping` or `fixxmlharvest`
   * when changes look good, merge to `dev` branch
   * in preparation for release, merge `dev` to `master`
+    * ideally, `master` branch will always be buildable and represent most "up-to-date" version of Combine
   * [release tagged release](https://github.com/WSULib/combine/wiki/Release-Conventions) with version, e.g. `v0.9`
